@@ -1,0 +1,60 @@
+About GoWit
+
+
+
+GoWit is a fast-growing global Retail Media technology company enabling retailers and marketplaces to 
+activate and monetize their first-party data across on-site, off-site, and in-store channels. Headquartered 
+in the U.S. with teams across EMEA, we are on a mission to redefine how commerce and media converge.
+
+
+We’re looking for someone who:
+
+
+
+Holds a Bachelor’s or Master’s degree in Computer Engineering, Software Engineering, or a related field,
+Has 1+ years of professional experience,
+Previous experience as a QA Engineer / Software Test Engineer is a plus,
+Is proficient with test automation frameworks such as Selenium, Cypress, or Playwright — or eager to learn them,
+Has experience or a strong interest in testing web applications,
+Is familiar with or interested in developing automation scripts using Java, JavaScript, or TypeScript.
+Has knowledge of Agile methodologies and DevOps practices, including CI/CD processes,
+Can proactively identify issues and propose solutions to improve software quality,
+Feels comfortable working in a dynamic, fast-changing, and lightly structured environment, and can set the right priorities,
+Possesses strong problem-solving, critical thinking, and debugging skills,
+Is curious, detail-oriented, and enjoys designing creative and effective test scenarios.
+
+
+Why Join GoWit?
+
+
+
+Work with a global, fast-scaling tech company transforming Retail Media,
+Remote-first culture with flexible working hours,
+Collaborative and innovative team environment.
+
+
+GoWit Hakkında
+
+GoWit, perakendecilerin ve pazar yerlerinin birinci taraf verilerini çevrimiçi, çevrimdışı ve mağaza içi 
+kanallar aracılığıyla etkinleştirmesine ve para kazanmasına olanak tanıyan hızla büyüyen global bir
+ Perakende Medya teknoloji şirketidir. ABD merkezli olup EMEA'da ekipleri bulunan GoWit, ticaret ve medyanın nasıl birleştiğini yeniden tanımlama misyonundadır.
+
+Aradığımız Kişi:
+
+Bilgisayar Mühendisliği, Yazılım Mühendisliği veya ilgili bir alanda Lisans veya Yüksek Lisans diplomasına sahip,
+1+ yıl profesyonel deneyime sahip,
+QA Mühendisi / Yazılım Test Mühendisi olarak önceki deneyim bir avantaj,
+Selenium, Cypress veya Playwright gibi test otomasyon çerçevelerinde yetkin veya bunları öğrenmeye istekli,
+Web uygulamalarını test etme konusunda deneyim veya güçlü bir ilgiye sahip,
+Java, JavaScript veya TypeScript kullanarak otomasyon scriptleri geliştirme konusunda bilgi sahibi veya ilgi duyan,
+Agile metodolojileri ve CI/CD süreçleri dahil olmak üzere DevOps uygulamaları hakkında bilgi sahibi,
+Yazılım kalitesini artırmak için sorunları proaktif bir şekilde tanımlama ve çözüm önerme yeteneğine sahip,
+Dinamik, hızlı değişen ve hafif yapılandırılmış bir ortamda çalışmaktan rahat hisseden ve doğru öncelikleri belirleyebilen,
+Güçlü problem çözme, eleştirel düşünme ve hata ayıklama becerilerine sahip,
+Meraklı, detay odaklı ve yaratıcı ve etkili test senaryoları tasarlamaktan hoşlanan.
+Neden GoWit'i Tercih Etmelisiniz?
+
+Perakende Medyayı dönüştüren global, hızlı büyüyen bir teknoloji şirketi ile çalışma fırsatı,
+Uzaktan çalışma kültürü ve esnek çalışma saatleri,
+İş birliği ve yenilikçi bir ekip ortamı.
+Herhangi bir ek bilgiye ihtiyacınız olursa lütfen belirtin!
